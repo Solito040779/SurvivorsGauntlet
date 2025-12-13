@@ -1,7 +1,8 @@
-Content/
-Config/
-SurvivorsGauntlet.uproject
+# Unreal Engine ignores
 Saved/
+Binaries/
+DerivedDataCache/
+Intermediate/
 
 # Build files
 Build/
