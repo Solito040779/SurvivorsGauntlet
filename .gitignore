@@ -9,7 +9,6 @@ Build/
 Platforms/
 
 # Large assets
-*.uasset
 *.umap
 *.wav
 *.mp3
